@@ -1,4 +1,7 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
 adafruit max4466,1,opencircuit,$14.02,$14.02,https://opencircuit.nl/product/electret-microphone-amplifier-max4466
 Fishy8 bare PCB fabrication (pack of 5),1,JLCPCB,$4.10,$4.10,"https://jlcpcb.com/user-center/orderDetails/?batchNum=W2026112307093001&type=myOrdersBatchSecendLevelRecord&batchOrderStatus=inProduce&batchBookingStatus=0&orderType=1,7"
+Bourns MF-R050 0.5 A resettable fuse,1,TME,$0.45,$0.45,https://www.tme.eu/nl/en/details/mf-r050/tht-polymer-fuses/bourns/
+Bourns 3296W-1-103LF 10 kΩ trimmer,1,TME,$1.91,$1.91,https://www.tme.eu/nl/en/details/3296w-1-103lf/3-8-inch-multiturn-tht-trimmers/bourns/
+SR Passives CF1/4W-1K 1 kΩ resistor (pack of 100),1,TME,$0.96,$0.96,https://www.tme.eu/nl/en/details/cf1_4w-1k/tht-resistors/sr-passives/
 Estimated total shipping,1,,,$3.00,
